@@ -13,12 +13,19 @@ Ikinjiden, iş amallaryny bozup, maliýe ýitgilerine we abraýyna zyýan ýetir
 
 Kiberhowpsuzlyk üçin amaly maslahatlar
 
-Güýçli parollary ulanyň: ähli onlaýn hasaplaryňyz üçin güýçli we üýtgeşik parollary ulanyň we ýygy-ýygydan üýtgediň. Güýçli parol azyndan 12 simwoldan ybarat bolmaly we baş we kiçi harplaryň, sanlaryň we ýörite nyşanlaryň garyndysyny öz içine almalydyr.
-Programma üpjünçiligiňizi täzeläň: kompýuter programma üpjünçiligiňizi we programmalaryňyzy iň soňky howpsuzlyk ýamalary we täzelenmeleri bilen täzeläň. Bu belli gowşak goralanlyklary düzetmäge we kiber hüjümleriniň howpuny azaltmaga kömek eder.
-Iki faktorly tanamaklygy ulanyň: iki faktorly tanamaklyk parolyňyza goşmaça telefonyňyza iberilen kod ýaly ikinji faktor talap edip goşmaça howpsuzlyk gatlagyny goşýar. Muny mümkin boldugyça ulanyň.
-Nämä basýandygyňyza üns beriň: Linklere basmakdan ýa-da näbelli ýa-da şübheli çeşmelerden goşundylary göçürip almakdan ägä boluň. bular şahsy maglumatlaryňyzy ogurlamak üçin döredilen fişing hatlary bolup biler.
-Wirusa we gorag diwaryny ulanyň: Wiruslardan, zyýanly programma üpjünçiliginden we beýleki kiber howplaryndan goramak üçin kompýuteriňize antiwirus we firewall programma üpjünçiligini guruň.
-Maglumatlaryňyzy ätiýaçlaň: möhüm maglumatlaryňyzy daşarky gaty diski ýa-da bulut ammaryna yzygiderli ätiýaçlaň. Kiber hüjümleri ýa-da enjam näsazlyklary sebäpli maglumat ýitirilen ýagdaýynda maglumatlaryňyzy dikeldip bilersiňiz.
+1.Güýçli parollary ulanyň: ähli onlaýn hasaplaryňyz üçin güýçli we üýtgeşik parollary ulanyň we ýygy-ýygydan üýtgediň. Güýçli parol azyndan 12 simwoldan ybarat bolmaly we baş we kiçi harplaryň, sanlaryň we ýörite nyşanlaryň garyndysyny öz içine almalydyr.
+
+2.Programma üpjünçiligiňizi täzeläň: kompýuter programma üpjünçiligiňizi we programmalaryňyzy iň soňky howpsuzlyk ýamalary we täzelenmeleri bilen täzeläň. Bu belli gowşak goralanlyklary düzetmäge we kiber hüjümleriniň howpuny azaltmaga kömek eder.
+
+3.Iki faktorly tanamaklygy ulanyň: iki faktorly tanamaklyk parolyňyza goşmaça telefonyňyza iberilen kod ýaly ikinji faktor talap edip goşmaça howpsuzlyk gatlagyny goşýar. Muny mümkin boldugyça ulanyň.
+
+4.Nämä basýandygyňyza üns beriň: Linklere basmakdan ýa-da näbelli ýa-da şübheli çeşmelerden goşundylary göçürip almakdan ägä boluň. bular şahsy maglumatlaryňyzy ogurlamak üçin döredilen fişing hatlary bolup biler.
+
+5.Wirusa we gorag diwaryny ulanyň: Wiruslardan, zyýanly programma üpjünçiliginden we beýleki kiber howplaryndan goramak üçin kompýuteriňize antiwirus we firewall programma üpjünçiligini guruň.
+
+6.Maglumatlaryňyzy ätiýaçlaň: möhüm maglumatlaryňyzy daşarky gaty diski ýa-da bulut ammaryna yzygiderli ätiýaçlaň. Kiber hüjümleri ýa-da enjam näsazlyklary sebäpli maglumat ýitirilen ýagdaýynda maglumatlaryňyzy dikeldip bilersiňiz.
+
 Netije
+
 Kiberhowpsuzlyk sanly döwrüň möhüm bölegi. Zerur çäreleri görmek we kiberhowpsuzlyk üçin iň oňat tejribeleri ýerine ýetirmek bilen, sanly baýlyklaryňyzy we onlaýn dünýäňizi kiber howplardan goramaga kömek edip bilersiňiz.
 [kiberhowpsuzlyk.docx](https://github.com/Omarbms562/Makalalar/files/11159152/kiberhowpsuzlyk.docx)
