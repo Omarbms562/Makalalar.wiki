@@ -16,6 +16,6 @@ Tehnologiýanyň ösmegi bilen sanly hereketiň netijesinde kabul edilýän sanl
 
 ***
 
-# **_Mollayew Bayramammet_**
+### **_Mollayew Bayramammet_**
 
 [Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11159163/Bilimde.emeli.intellekt.docx)
