@@ -8,7 +8,6 @@ Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň dü
 Fakultetlar
 
 • Himiki we nanotehnologiýa
-
 • Kompýuter ylymlary we magumat tehnologýalary
 
 • Kiberfiziki ulgamlar
