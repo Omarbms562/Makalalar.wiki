@@ -21,7 +21,7 @@ Pullary bir ýerden başga ýere geçirmegiň bahasy barada Bill Geýts “Bloom
 
 
 ***
-_**Ilwow Arslan**_
+### _**Ilwow Arslan**_
 
 [Bitcoin.docx](https://github.com/Omarbms562/Makalalar/files/11159142/Bitcoin.docx)
 
