@@ -32,4 +32,5 @@ Mobil we web in inžinerçiligi programma üpjünçiligini ösdürmek dünýäsi
 ***
 
 **_Şöhradow Ýeňiş_**
+
 [mobil we web inžinerçiligi.docx](https://github.com/Omarbms562/Makalalar/files/11162707/mobil.we.web.inzinerciligi.docx)
