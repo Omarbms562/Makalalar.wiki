@@ -1,4 +1,7 @@
 
+[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162204/Bilimde.emeli.intellekt.docx)
+[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162207/Bilimde.emeli.intellekt.docx)
+
 [Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162187/Bilimde.emeli.intellekt.docx)
 Bilimde emeli intellekt
 Edward Fredkiniň pikiriçe: “Taryhda üç sany uly waka bar. Bularyň birinjisi älemiň ýaradylyşydyr.Ikinjisi, durmuşyň başlangyjydyr. Üçünjisi, emeli intellektiň döremegi. Bu sözleme esaslanyp,emeli intellektiň potensialynyň we gidip boljak nokadynyň göz öňüne getirilýänlerden has ýokary bolup biljekdigi öňe sürülýär. Baş aýlanýan tizlikde öňe gidýän bu tehnologiýa, dürli tarapdan bilime güýç goşýar we okuw prosesinde ýüze çykan kynçylyklary ýeňip geçmekde has tizlenmäni döredjekdigi şübhesizdir.
@@ -24,3 +27,4 @@ Tehnologiýanyň ösmegi bilen sanly hereketiň netijesinde kabul edilýän sanl
 ### **_Mollayew Bayramammet_**
 
 
+[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162212/Bilimde.emeli.intellekt.docx)
