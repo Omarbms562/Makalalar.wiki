@@ -19,6 +19,8 @@ Reaksiýalary
 Käbir ykdysatçylar bitkoine oňyn garasa, beýlekiler muňa şübheli garaýarlar. Çikago federasiýasynyň uly ykdysatçysy Fransua R.Welde bitkoini "sanly pul döretmegiň ajaýyp usuly" diýip häsiýetlendirdi. Pol Krugman we Bred DeLong näme üçin durnukly bolmalydygyny we esasy bahasyny soranda, bitcoin-de ýalňyşlyklar tapdylar. Ykdysatçy Jon Kuiggin bitkoini "netijeli bazar gipotezasynyň iň soňky bulaşyklygy" diýip tankytlady. st. Luis Federal Banky, Deýwid Andolfatto bitcoin guramasyna howp salýandygyny aýtdy. “PayPal” -yň prezidenti Deýwid A. Markus bitkoini “tygşytlamak üçin iň amatly ýer” diýip atlandyrýar, ýöne gymmatyndaky deňsizlik azalýança walýuta öwrülmejekdigini öňe sürýär.
 Pullary bir ýerden başga ýere geçirmegiň bahasy barada Bill Geýts “Bloomberg LP” -e beren interwýusynda: “Bitcoin tolgundyryjy, sebäbi onuň arzan bolup biljekdigini görkezýär.”
 
-                   _**Ilwow Arslan**_
+
+***
+_**Ilwow Arslan**_
 [Bitcoin.docx](https://github.com/Omarbms562/Makalalar/files/11159142/Bitcoin.docx)
 
