@@ -55,6 +55,6 @@ Institutyň esasy wezipeleri:
 
 ***
 
-_**Saryyew Guwanch**_
+### _**Saryýew Guwanch**_
 
 (https://github.com/Omarbms562/Makalalar/files/11159464/Turkmenistanyn.Oguz.han.adyndaky.Inzener-tehnologiyalar.uniwersiteti.docx)
