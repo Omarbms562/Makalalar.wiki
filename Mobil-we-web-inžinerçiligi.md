@@ -29,3 +29,7 @@ Netije
 
 Mobil we web in inžinerçiligi programma üpjünçiligini ösdürmek dünýäsinde möhüm ugurlardyr. Mobil goşundylaryny, web programmalaryny ýa-da ikisini hem ösdürmäge gyzyklanýarsyňyzmy, bu ugurlarda üstünlikli karýerany dowam etdirmek üçin köp mümkinçilik bar. Esasy başarnyklary özleşdirmek we göwrümli we modully programmalary gurmak bilen, özüňiziň bardygyňyzy anyklap bilersiňiz gelejek üçin bir ädim öňe ýöre!
 
+***
+
+**_Şöhradow Ýeňiş_**
+[mobil we web inžinerçiligi.docx](https://github.com/Omarbms562/Makalalar/files/11162707/mobil.we.web.inzinerciligi.docx)
