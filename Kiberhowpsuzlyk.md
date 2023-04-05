@@ -32,4 +32,4 @@ Kiberhowpsuzlyk sanly döwrüň möhüm bölegi. Zerur çäreleri görmek we kib
 ***
 ### _**Şamammedow Serdarmuhammet**_
 
-[kiberhowpsuzlyk.docx](https://github.com/Omarbms562/Makalalar/files/11159152/kiberhowpsuzlyk.docx)
+[kiberhowpsuzlyk.docx](https://github.com/Omarbms562/Makalalar/files/11162230/kiberhowpsuzlyk.docx)
