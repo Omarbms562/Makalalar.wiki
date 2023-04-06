@@ -27,7 +27,7 @@ Bu, üýtgeýän we modully, zerur bolanda täze aýratynlyklary we gyzyklylygy 
 
 Netije
 
-Mobil we web in inžinerçiligi programma üpjünçiligini ösdürmek dünýäsinde möhüm ugurlardyr. Mobil goşundylaryny, web programmalaryny ýa-da ikisini hem ösdürmäge gyzyklanýarsyňyzmy, bu ugurlarda üstünlikli karýerany dowam etdirmek üçin köp mümkinçilik bar. Esasy başarnyklary özleşdirmek we göwrümli we modully programmalary gurmak bilen, özüňiziň bardygyňyzy anyklap bilersiňiz gelejek üçin bir ädim öňe ýöre!
+Mobil we web in inžinerçiligi programma üpjünçiligini ösdürmek dünýäsinde möhüm ugurlardyr. Mobil goşundylaryny, web programmalaryny ýa-da ikisini hem ösdürmäge gyzyklanýarsyňyzmy, bu ugurlarda üstünlikli karýerany dowam etdirmek üçin köp mümkinçilik bar. Esasy başarnyklary özleşdirmek we göwrümli we modully programmalary gurmak bilen, özüňiziň bardygyňyzy anyklap bilersiňiz.
 
 ***
 
