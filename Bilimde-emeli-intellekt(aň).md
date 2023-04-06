@@ -1,9 +1,5 @@
+Bilimde emeli intellekt(aň)
 
-[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162204/Bilimde.emeli.intellekt.docx)
-[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162207/Bilimde.emeli.intellekt.docx)
-
-[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162187/Bilimde.emeli.intellekt.docx)
-Bilimde emeli intellekt
 Edward Fredkiniň pikiriçe: “Taryhda üç sany uly waka bar. Bularyň birinjisi älemiň ýaradylyşydyr.Ikinjisi, durmuşyň başlangyjydyr. Üçünjisi, emeli intellektiň döremegi. Bu sözleme esaslanyp,emeli intellektiň potensialynyň we gidip boljak nokadynyň göz öňüne getirilýänlerden has ýokary bolup biljekdigi öňe sürülýär. Baş aýlanýan tizlikde öňe gidýän bu tehnologiýa, dürli tarapdan bilime güýç goşýar we okuw prosesinde ýüze çykan kynçylyklary ýeňip geçmekde has tizlenmäni döredjekdigi şübhesizdir.
 
 Hakykatdanam, häzirki döwürde tehnologiýa we sanly hereket bile baglanşyksyz ýer ýok diýen ýaly. Akylly jaýlar, akylly telefonlar, akylly tagtalar, akylly awtoulaglar we ş.m. Akylly enjamlar bu durmuşymyzyň bir bölegine öwrüldi. Emma bu ýerde iň möhüm faktor tehnologiýalaryň kim tarapyndan ulanylýandygy.
