@@ -30,6 +30,9 @@ Netije
 Kiberhowpsuzlyk sanly döwrüň möhüm bölegi. Zerur çäreleri görmek we kiberhowpsuzlyk üçin iň oňat tejribeleri ýerine ýetirmek bilen, sanly baýlyklaryňyzy we onlaýn dünýäňizi kiber howplardan goramaga kömek edip bilersiňiz.
 
 ***
-### _**Şamammedow Serdarmuhammet**_
+### **Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby**
+
+### **Mollaýew Baýramamet**
+
 
 [kiberhowpsuzlyk.docx](https://github.com/Omarbms562/Makalalar/files/11162230/kiberhowpsuzlyk.docx)
