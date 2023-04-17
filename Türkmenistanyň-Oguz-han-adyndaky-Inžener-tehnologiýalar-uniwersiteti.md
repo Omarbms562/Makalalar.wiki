@@ -1,7 +1,6 @@
 Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetini döretmek hakynda» 7041-nji Permany esasynda döredilen Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň baş maksady ýurdumyzyň innowasion ulgamyny kämilleşdirmek, ýokary derejeli hünärmenler bilen üpjün etmek, bilim, ylym, önümçilik, innowasiýa we işewürlik pudaklaryny toplumlaýyn bir ýere jemlemekdir. 
 
 Taryhy
-
 Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersiteti Aşgabat şäherinde 2016-njy ýylda açyldy. Bu ýokary okuw jaýy türkmen-ýapon gatnaşyklarynyň bilim we medeniýet ulgamynda ädilen möhüm ädimleriň biri bolup durýar.
 Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň düzümine ýurdumyzyň ykdysady, ylym, bilim, senagat kuwwatyny dünýä derejelerine ýetirmek üçin zerur bolan ugurlar we hünärler goşuldy we 5 sany fakultet döredildi:
 
