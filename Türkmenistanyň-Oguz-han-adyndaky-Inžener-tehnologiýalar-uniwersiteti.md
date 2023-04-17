@@ -54,7 +54,7 @@ Institutyň esasy wezipeleri:
 — dermanlary, bejeriji we beýleki häsiýetli iýmit goşundylaryny, ýakymly ysly-gözellik serişdelerini öndürmek üçin ylmy-barlag işlerini geçirmek, olaryň synag möçberlerini öndürmek we olary bellenilen tertipde satmak.
 
 ***
-
-### _**Saryýew Guwanch**_
+### **Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby**
+### **Saryýew Guwanch**
 
 [Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersiteti.docx](https://github.com/Omarbms562/Makalalar/files/11162235/Turkmenistanyn.Oguz.han.adyndaky.Inzener-tehnologiyalar.uniwersiteti.docx)
