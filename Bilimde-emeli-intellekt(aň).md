@@ -21,7 +21,4 @@ Tehnologiýanyň ösmegi bilen sanly hereketiň netijesinde kabul edilýän sanl
 ***
 ****Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby****
 
-****Mollaýew Baýramämet****
-
-
-[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11162212/Bilimde.emeli.intellekt.docx)
+****Ilwow Arslan****
