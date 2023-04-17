@@ -1,4 +1,3 @@
-Bitcoin
 Bitcoin (₿), 2008-nji ýylda Satoshi Nakamoto adyny ulanan näbelli bir kişi ýa-da topar tarapyndan döredilen kripto pul birligidir. Bitcoin, 2009-nji ýylda açyk çeşmeli programma üpjünçiligi hökmünde ýaýlymlananda ulamaga başlandy.
 
 Bitcoin, merkezi banky ýa-da ýeke bir administrator bolmazdan, araçylar zerurlygy gerekmezden deň-duşlar arasyndaky bitcoin torunda ulanyjydan ulanyja iberilip bilinýän, merkezi bolmadyk sanly pul birligidir. Amallar, kriptografiýa arkaly tor düwümleri tarapyndan tassyklanýar we blok zynjyry diýip atlandyrylýan halka açyk depderde ýazdyrylýar. Bitcoinler, gazyp almak diýilýän prosesiň baýragy hökmünde döredilýär. Beýleki pul birlikleri, önümler we hyzmatlar bilen çalşyrylyp bilinýär. Cambridge Uniwersiteti tarapyndan geçirilen gözlegiň netijesinde, 2017-nji ýylda kripto pul gapjygy ulanýan 2,9-dan 5,8 million özboluşly ulanyjynyň bardygyny, köpüsiniň bitcoin ulanýandygy çaklanyldy.
