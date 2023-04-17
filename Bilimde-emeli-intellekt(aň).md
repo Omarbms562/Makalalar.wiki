@@ -1,4 +1,6 @@
 
+[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11252107/Bilimde.emeli.intellekt.docx)
+
 [Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11252061/Bilimde.emeli.intellekt.docx)
 
 [Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11252053/Bilimde.emeli.intellekt.docx)
@@ -26,3 +28,6 @@ Tehnologiýanyň ösmegi bilen sanly hereketiň netijesinde kabul edilýän sanl
 ****Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby****
 
 ****Ilwow Arslan****
+
+[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11252146/Bilimde.emeli.intellekt.docx)
+
