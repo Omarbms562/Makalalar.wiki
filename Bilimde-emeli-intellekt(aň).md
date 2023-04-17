@@ -20,6 +20,7 @@ Tehnologiýanyň ösmegi bilen sanly hereketiň netijesinde kabul edilýän sanl
 
 ***
 ****Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby****
+
 ****Mollaýew Baýramämet****
 
 
