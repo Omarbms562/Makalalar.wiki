@@ -22,6 +22,6 @@ Pullary bir ýerden başga ýere geçirmegiň bahasy barada Bill Geýts “Bloom
 
 ***
 ### ****Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby****
-_### _**Ilwow Arslan**__
+### **Ilwow Arslan**
 
 [Bitcoin.docx](https://github.com/Omarbms562/Makalalar/files/11162218/Bitcoin.docx)
