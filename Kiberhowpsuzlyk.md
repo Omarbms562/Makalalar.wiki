@@ -34,5 +34,4 @@ Kiberhowpsuzlyk sanly döwrüň möhüm bölegi. Zerur çäreleri görmek we kib
 
 ### **Mollaýew Baýramamet**
 
-
-[kiberhowpsuzlyk.docx](https://github.com/Omarbms562/Makalalar/files/11162230/kiberhowpsuzlyk.docx)
+[kiberhowpsuzlyk.docx](https://github.com/Omarbms562/Makalalar/files/11252257/kiberhowpsuzlyk.docx)
