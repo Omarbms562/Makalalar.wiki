@@ -5,18 +5,6 @@ Taryhy
 Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersiteti Aşgabat şäherinde 2016-njy ýylda açyldy. Bu ýokary okuw jaýy türkmen-ýapon gatnaşyklarynyň bilim we medeniýet ulgamynda ädilen möhüm ädimleriň biri bolup durýar.
 Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň düzümine ýurdumyzyň ykdysady, ylym, bilim, senagat kuwwatyny dünýä derejelerine ýetirmek üçin zerur bolan ugurlar we hünärler goşuldy we 5 sany fakultet döredildi:
 
-Fakultetlar
-
-• Himiki we nanotehnologiýa
-
-• Kompýuter ylymlary we magumat tehnologýalary
-
-• Kiberfiziki ulgamlar
-
-• Innowasiýalaryň ykdysadyýeti
-
-• Biotehnologiýa we ekologiýa
-
 Himiki we nanotehnologiýa fakulteti.
 Bu ýerde okuwlar materiallar baradaky ylymlary we tehnologiýalary öwrenmekden başlanar hem-de ýarymgeçirijileri, metallary, keramikany, ýumşak we beýleki maddalary düýpli öwrenmek bilen dowam eder. Esasy üns nanohimiýada, elektronikada, energiýany bir görnüşden başga görnüşe öwürmekde, biolukmançylykda ulanylýan tehnologiýalara berler.
 
