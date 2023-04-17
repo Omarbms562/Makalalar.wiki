@@ -1,4 +1,6 @@
 
+[Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11252061/Bilimde.emeli.intellekt.docx)
+
 [Bilimde emeli intellekt.docx](https://github.com/Omarbms562/Makalalar/files/11252053/Bilimde.emeli.intellekt.docx)
 Bilimde emeli intellekt(aň)
 
