@@ -19,7 +19,7 @@ Emeli intellekt düşünjesini ara alyp maslahatlaşmazdan ozal emeli we akyl ta
 Tehnologiýanyň ösmegi bilen sanly hereketiň netijesinde kabul edilýän sanlaşdyrmak bilim pudagyna-da täsir etdi. Bilim bu hereketi öz içindäki dürli ugurlarda ösmäge ylym- bilim almana aňsatlaşdyryp akylly tagtalary, planşetleri we interneti ulanmak bilen sanlylaşdyryldy. Distansion bilim, umuman, emeli intellekt ýaly, aňsatlaşdyrýar we çözýär. Distansion bilim wagtyň geçmegi bilen dürli usullar bilen kesgitlenildi.Distansion bilim, umuman aýdylanda, biri-birinden uzak bolan adamlar üçin tehnologiki aragatnaşygyň we özara täsiriň berilýän bilim görnüşidir.Gurallar we enjamlar bilen ýasalan programmalar bilen, maglumatlaryň geçiriljek wagtynyň we ýeriniň çeýeligi bar.
 
 ***
-Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby
+**Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby**
 ### **_Mollayew Bayramammet_**
 
 
