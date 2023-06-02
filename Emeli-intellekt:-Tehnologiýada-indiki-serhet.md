@@ -8,7 +8,7 @@ AI-iň mümkin bolan goşundylary gaty giňdir. AI ulgamlary saglygy goraýyş, 
 
 AI-iň geljegi gaty ýagty. AI ulgamlary diňe ýakyn ýyllarda has güýçli we çylşyrymly bolar. Bu, adamzat üçin täze goşundylaryň we peýdalaryň giň toplumyna getirer.
 
-**AI gözleginiň iň geljegi uly ugurlary:****Generative AI:** AI-iň bu görnüşi şekil, tekst we saz ýaly täze mazmun döredip biler. Generative AI güýmenje, mahabat we dizaýn ýaly köp pudakda öwrülişik mümkinçiligine eýe.**Garşydaş AI:** AI-iň bu görnüşi beýleki AI ulgamlary bilen bäsleşmek üçin döredildi. “Adversarial AI” täze howpsuzlyk ulgamlaryny, öz-özi sürýän awtoulaglary we beýleki programmalary ösdürmek üçin ulanylýar.**Düşündirip boljak AI:** AI-iň bu görnüşi öz kararlaryny düşündirmek üçin döredildi. Düşündirilýän AI ulanyjylar bilen ynam döretmek we AI ulgamlarynyň ahlak taýdan ulanylmagyny üpjün etmek üçin möhümdir.
+AI gözleginiň iň geljegi uly ugurlary:****Generative AI:** AI-iň bu görnüşi şekil, tekst we saz ýaly täze mazmun döredip biler. Generative AI güýmenje, mahabat we dizaýn ýaly köp pudakda öwrülişik mümkinçiligine eýe.**Garşydaş AI:** AI-iň bu görnüşi beýleki AI ulgamlary bilen bäsleşmek üçin döredildi. “Adversarial AI” täze howpsuzlyk ulgamlaryny, öz-özi sürýän awtoulaglary we beýleki programmalary ösdürmek üçin ulanylýar.**Düşündirip boljak AI:** AI-iň bu görnüşi öz kararlaryny düşündirmek üçin döredildi. Düşündirilýän AI ulanyjylar bilen ynam döretmek we AI ulgamlarynyň ahlak taýdan ulanylmagyny üpjün etmek üçin möhümdir.
 AI-iň geljegi mümkinçiliklerden doly. AI ulgamlary durmuşymyzy köp tarapdan gowulaşdyrmak mümkinçiligine eýe. AI gözlegleri barada habarly bolmak we AI-iň gowy ulanylmagyny üpjün edýän syýasatlary işläp düzmek möhümdir.
 
 **AI häzirki dünýäni nähili üýtgedýär**
