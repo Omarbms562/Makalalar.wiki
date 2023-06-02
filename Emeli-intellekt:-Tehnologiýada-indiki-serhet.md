@@ -35,6 +35,5 @@ AI häzirki wagtda dünýäde uly täsir edýär. Ine birnäçe mysal:
 AI täze müşderi hyzmaty söhbetdeşliklerini döretmek üçin ulanylýar. Bu söhbetdeşlikler müşderileriň soraglaryna jogap berip biler we adam gatyşmagynyň zerurlygy bolmazdan meseleleri çözüp biler.
 
 Bular AI-iň häzirki wagtda dünýäni üýtgetmeginiň birnäçe mysallary. AI ösmegini dowam etdirýärkä, durmuşymyza has uly täsir edip biler.
-
-``
-Annanurow Serdar & Kerimow Bezirgen
+***
+**Annanurow Serdar & Kerimow Bezirgen**
