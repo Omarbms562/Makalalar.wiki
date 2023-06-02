@@ -10,27 +10,12 @@ AI-iň geljegi gaty ýagty. AI ulgamlary diňe ýakyn ýyllarda has güýçli we
 
 **AI gözleginiň iň geljegi uly ugurlary:**
 
-**Generative AI:** AI-iň bu görnüşi şekil, tekst we saz ýaly täze mazmun döredip biler. Generative AI güýmenje, mahabat we dizaýn ýaly köp pudakda öwrülişik mümkinçiligine eýe.
-
-**Garşydaş AI:** AI-iň bu görnüşi beýleki AI ulgamlary bilen bäsleşmek üçin döredildi. “Adversarial AI” täze howpsuzlyk ulgamlaryny, öz-özi sürýän awtoulaglary we beýleki programmalary ösdürmek üçin ulanylýar.
-
-**Düşündirip boljak AI:** AI-iň bu görnüşi öz kararlaryny düşündirmek üçin döredildi. Düşündirilýän AI ulanyjylar bilen ynam döretmek we AI ulgamlarynyň ahlak taýdan ulanylmagyny üpjün etmek üçin möhümdir.
-
+**Generative AI:** AI-iň bu görnüşi şekil, tekst we saz ýaly täze mazmun döredip biler. Generative AI güýmenje, mahabat we dizaýn ýaly köp pudakda öwrülişik mümkinçiligine eýe.**Garşydaş AI:** AI-iň bu görnüşi beýleki AI ulgamlary bilen bäsleşmek üçin döredildi. “Adversarial AI” täze howpsuzlyk ulgamlaryny, öz-özi sürýän awtoulaglary we beýleki programmalary ösdürmek üçin ulanylýar.**Düşündirip boljak AI:** AI-iň bu görnüşi öz kararlaryny düşündirmek üçin döredildi. Düşündirilýän AI ulanyjylar bilen ynam döretmek we AI ulgamlarynyň ahlak taýdan ulanylmagyny üpjün etmek üçin möhümdir.
 AI-iň geljegi mümkinçiliklerden doly. AI ulgamlary durmuşymyzy köp tarapdan gowulaşdyrmak mümkinçiligine eýe. AI gözlegleri barada habarly bolmak we AI-iň gowy ulanylmagyny üpjün edýän syýasatlary işläp düzmek möhümdir.
 
 **AI häzirki dünýäni nähili üýtgedýär**
 
-AI häzirki wagtda dünýäde uly täsir edýär. Ine birnäçe mysal:
-
-**Özbaşdak hereket edýän awtoulaglar:** Öz-özi sürýän awtoulaglar Google we Uber ýaly kompaniýalar tarapyndan ösdürilýär. Bu awtoulaglar ýollarda gezmek we päsgelçiliklerden gaça durmak üçin AI-ni ulanýarlar.
-
-**Lukmançylyk diagnozy:** AI täze lukmançylyk anyklaýyş gurallaryny döretmek üçin ulanylýar. Bu gurallar lukmanlara keselleri has takyk we çalt kesgitlemäge kömek edip biler.
-
-**Galplygy ýüze çykarmak:** AI täze galplygy ýüze çykarmak gurallaryny döretmek üçin ulanylýar. Bu gurallar banklara we beýleki kärhanalara galp amallary ýüze çykarmaga kömek edip biler.
-
-AI täze müşderi hyzmaty söhbetdeşliklerini döretmek üçin ulanylýar. Bu söhbetdeşlikler müşderileriň soraglaryna jogap berip biler we adam gatyşmagynyň zerurlygy bolmazdan meseleleri çözüp biler.
-
-Bular AI-iň häzirki wagtda dünýäni üýtgetmeginiň birnäçe mysallary. AI ösmegini dowam etdirýärkä, durmuşymyza has uly täsir edip biler.
+AI häzirki wagtda dünýäde uly täsir edýär. Ine birnäçe mysal:**Özbaşdak hereket edýän awtoulaglar:** Öz-özi sürýän awtoulaglar Google we Uber ýaly kompaniýalar tarapyndan ösdürilýär. Bu awtoulaglar ýollarda gezmek we päsgelçiliklerden gaça durmak üçin AI-ni ulanýarlar.**Lukmançylyk diagnozy:** AI täze lukmançylyk anyklaýyş gurallaryny döretmek üçin ulanylýar. Bu gurallar lukmanlara keselleri has takyk we çalt kesgitlemäge kömek edip biler.**Galplygy ýüze çykarmak:** AI täze galplygy ýüze çykarmak gurallaryny döretmek üçin ulanylýar. Bu gurallar banklara we beýleki kärhanalara galp amallary ýüze çykarmaga kömek edip biler.AI täze müşderi hyzmaty söhbetdeşliklerini döretmek üçin ulanylýar. Bu söhbetdeşlikler müşderileriň soraglaryna jogap berip biler we adam gatyşmagynyň zerurlygy bolmazdan meseleleri çözüp biler.Bular AI-iň häzirki wagtda dünýäni üýtgetmeginiň birnäçe mysallary. AI ösmegini dowam etdirýärkä, durmuşymyza has uly täsir edip biler.
 ***
                                                                                                   
 ### **Annanurow Serdar & Kerimow Bezirgen**
