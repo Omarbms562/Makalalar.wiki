@@ -36,4 +36,6 @@ AI täze müşderi hyzmaty söhbetdeşliklerini döretmek üçin ulanylýar. Bu 
 
 Bular AI-iň häzirki wagtda dünýäni üýtgetmeginiň birnäçe mysallary. AI ösmegini dowam etdirýärkä, durmuşymyza has uly täsir edip biler.
 ***
-## **Annanurow Serdar & Kerimow Bezirgen**
+                                                                                                  
+### **Annanurow Serdar & Kerimow Bezirgen**
+[Artificial intelligence.docx](https://github.com/Omarbms562/Makalalar/files/11638297/Artificial.intelligence.docx)
