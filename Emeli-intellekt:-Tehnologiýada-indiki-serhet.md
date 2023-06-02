@@ -6,8 +6,6 @@ Emeli intellekt (AI) durmuşymyzyň köp tarapyny özgertmek mümkinçiligine e�
 
 **Kompýuter görüşi (Computer vision):** AI-iň bu görnüşi maşynlara daş-töweregindäki dünýäni görmäge we düşünmäge mümkinçilik berýär. Kompýuter görüşi, öz-özi sürýän awtoulaglar, ýüzi tanamak we lukmançylyk şekil derňewi ýaly programmalarda ulanylýar.
 
-AI-iň mümkin bolan goşundylary gaty giňdir. AI ulgamlary saglygy goraýyş, bilim, ulag we beýleki köp ugurlary gowulandyrmak üçin ulanylyp bilner. Şeýle hem, häzirki wagtda göz öňüne getirip bilmeýän täze önümleri we hyzmatlary döretmek üçin ulanylyp bilner. Elbetde, AI bilen baglanyşykly käbir töwekgelçilikler hem bar. Mysal üçin, käbir hünärmenler AI-iň şeýle bir akylly bolup, adamzada howp abandyrmagyndan howatyr edýärler. Beýlekiler, AI-iň adam gatyşmazdan öldürip biljek awtonom ýarag ulgamlaryny döretmek üçin ulanylmagyndan howatyr edýärler. Töwekgelçiliklere garamazdan, AI-iň potensial peýdalary gaty uludyr. AI durmuşymyzy köp tarapdan gowulaşdyrmak mümkinçiligine eýedir. AI-iň töwekgelçiliklerini we peýdalaryny üns bilen gözden geçirmek we AI-iň oňat peýdalanylmagyny üpjün etmek üçin çäreleri işläp düzmek möhümdir.
-
 **AI-iň geljegi**
 
 AI-iň geljegi gaty ýagty. AI ulgamlary diňe ýakyn ýyllarda has güýçli we çylşyrymly bolar. Bu, adamzat üçin täze goşundylaryň we peýdalaryň giň toplumyna getirer.
