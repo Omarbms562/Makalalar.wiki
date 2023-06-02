@@ -32,7 +32,9 @@ AI häzirki wagtda dünýäde uly täsir edýär. Ine birnäçe mysal:
 
 **Galplygy ýüze çykarmak:** AI täze galplygy ýüze çykarmak gurallaryny döretmek üçin ulanylýar. Bu gurallar banklara we beýleki kärhanalara galp amallary ýüze çykarmaga kömek edip biler.
 
-[Artificial intelligence.docx](https://github.com/Omarbms562/Makalalar/files/11638200/Artificial.intelligence.docx) AI täze müşderi hyzmaty söhbetdeşliklerini döretmek üçin ulanylýar. Bu söhbetdeşlikler müşderileriň soraglaryna jogap berip biler we adam gatyşmagynyň zerurlygy bolmazdan meseleleri çözüp biler.
+AI täze müşderi hyzmaty söhbetdeşliklerini döretmek üçin ulanylýar. Bu söhbetdeşlikler müşderileriň soraglaryna jogap berip biler we adam gatyşmagynyň zerurlygy bolmazdan meseleleri çözüp biler.
 
 Bular AI-iň häzirki wagtda dünýäni üýtgetmeginiň birnäçe mysallary. AI ösmegini dowam etdirýärkä, durmuşymyza has uly täsir edip biler.
 
+``
+Annanurow Serdar & Kerimow Bezirgen
