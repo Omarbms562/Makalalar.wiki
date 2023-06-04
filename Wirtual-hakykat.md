@@ -13,7 +13,7 @@ VR ulanmagyň köp peýdasy bar, şol sanda:
 •	Okuw: VR okuw üçin ulanylyp bilner, bu ýerde ulanyjylar howpsuz we hakyky gurşawda täze hünärleri öwrenip bilerler.
 •	Bilim: VR bilim üçin ulanylyp bilner, bu ýerde talyplar dürli dersler barada has çuňňur we interaktiw usulda öwrenip bilerler.
 
-**## VR kynçylyklary**
+## **VR kynçylyklary**
 
 VR-iň köp peýdasy bar bolsa, VR esasy tehnologiýa öwrülmezden ozal çözülmeli käbir kynçylyklar hem bar. Bu kynçylyklar şulary öz içine alýar:
 
