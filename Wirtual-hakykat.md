@@ -33,4 +33,5 @@ VR bilen başlamak isleseňiz, etmeli birnäçe işiňiz bar. Ilki bilen VR äý
 VR, daş-töweregimizdäki dünýä bilen gatnaşygymyzy üýtgetmek mümkinçiligine eýe bolan täze we tolgundyryjy tehnologiýa. VR-ni synap görmek isleseňiz, muny etmegi maslahat berýärin. Tejribäniň näderejede täsirli we gyzykly bolup biljekdigine geň galyp bilersiňiz.
 
 ***
-# Açylow Furkat
+**## Açylow Furkat**
+[Wirtual hakykat.docx](https://github.com/Omarbms562/Makalalar/files/11645842/Wirtual.hakykat.docx)
