@@ -33,3 +33,8 @@ Kynçylyklara garamazdan, AR kompýuterler we daş-töweregimizdäki dünýä bi
 * **Güýmenje:** AR täze we tolgundyryjy oýunlary, filmleri we beýleki güýmenje görnüşlerini döretmek üçin ulanylyp bilner.
 
 AR, ýaşaýyş, işlemek we oýnamak usulymyzy üýtgetmek mümkinçiligi bolan güýçli tehnologiýa. AR tehnologiýasy ösmegi bilen, gündelik durmuşymyzda AR-yň has köp ulanylyşyny göreris.
+
+***
+Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby
+
+**## Howmaýew Gurbannazar**
