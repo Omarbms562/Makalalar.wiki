@@ -1,3 +1,5 @@
+
+[Giňeldilen hakykat .docx](https://github.com/Omarbms562/Makalalar/files/11657767/Gineldilen.hakykat.docx)
 ## Giňeldilen hakykat (AR): Adam-kompýuter gatnaşyklarynyň geljegi
 
 Giňeldilen hakykat (AR), ulanyjynyň hakyky dünýä garaýşynda kompýuterde döredilen şekili artdyrýan, şeýlelik bilen birmeňzeş görnüşi üpjün edýän tehnologiýa. AR, kompýuterler we daş-töweregimizdäki dünýä bilen gatnaşygymyzy üýtgetmek üçin potensiala eýe.
