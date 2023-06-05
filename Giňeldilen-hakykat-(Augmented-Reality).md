@@ -9,7 +9,7 @@ AR henizem ösüşiň başlangyç döwründe, ýöne esasy bozujy tehnologiýa b
 ## AR-nyň potensial peýdalary:
 * **Önümçiligiň ýokarlanmagy:** AR bize hakyky wagtda maglumat we görkezmeler bermek arkaly has öndürijilikli bolup biler. Mysal üçin, AR hirurglara operasiýa etmekde ýa-da zawod işgärlerine önüm ýygnamaga kömek etmek üçin ulanylyp bilner.
 
-* ** Kämilleşdirilen okuw:** AR öwrenmegi has täsirli we özüne çekiji edip täze zatlary öwrenmäge kömek edip biler. Mysal üçin, AR okuwçylara anatomiýa öwretmek ýa-da saz guralyny çalmagy öwretmek üçin ulanylyp bilner.
+* **Kämilleşdirilen okuw:**AR öwrenmegi has täsirli we özüne çekiji edip täze zatlary öwrenmäge kömek edip biler. Mysal üçin, AR okuwçylara anatomiýa öwretmek ýa-da saz guralyny çalmagy öwretmek üçin ulanylyp bilner.
 
 * **Köpçüligiň köpelmegi:** AR täze we tolgundyryjy tejribe döredip has gyzykly bolmaga kömek edip biler. Mysal üçin, AR oýun oýnamak, film görmek ýa-da täze ýerleri öwrenmek üçin ulanylyp bilner.
 
