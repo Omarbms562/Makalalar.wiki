@@ -2,9 +2,7 @@
 ## Giňeldilen hakykat (AR): Adam-kompýuter gatnaşyklarynyň geljegi
 
 Giňeldilen hakykat (AR), ulanyjynyň hakyky dünýä garaýşynda kompýuterde döredilen şekili artdyrýan, şeýlelik bilen birmeňzeş görnüşi üpjün edýän tehnologiýa. AR, kompýuterler we daş-töweregimizdäki dünýä bilen gatnaşygymyzy üýtgetmek üçin potensiala eýe.
-
 AR-ny ulanmagyň dürli usullary bar. Mysal üçin, AR önümdäki bellikler ýa-da ugurlar ýaly hakyky dünýädäki zatlar hakda maglumat bermek üçin ulanylyp bilner. AR, adaty oýunlara we simulýasiýalara garanyňda has täsirli we özüne çekiji oýunlary we simulýasiýalary döretmek üçin hem ulanylyp bilner.
-
 AR henizem ösüşiň başlangyç döwründe, ýöne esasy bozujy tehnologiýa bolmak mümkinçiligine eýe. AR-nyň işleýşimizi, öwrenmegimizi we oýnamagymyzy üýtgetmek mümkinçiligi bar. Durmuşymyzy has öndürijilikli, has täsirli we gyzykly etmek üçin mümkinçilikleri bar.
 
 ## AR-nyň potensial peýdalary:
