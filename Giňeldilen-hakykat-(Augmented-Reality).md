@@ -1,18 +1,17 @@
-
-## Giňeldilen hakykat (AR): Adam-kompýuter gatnaşyklarynyň geljegi
+### Giňeldilen hakykat (AR): Adam-kompýuter gatnaşyklarynyň geljegi
 
 Giňeldilen hakykat (AR), ulanyjynyň hakyky dünýä garaýşynda kompýuterde döredilen şekili artdyrýan, şeýlelik bilen birmeňzeş görnüşi üpjün edýän tehnologiýa. AR, kompýuterler we daş-töweregimizdäki dünýä bilen gatnaşygymyzy üýtgetmek üçin potensiala eýe.
 AR-ny ulanmagyň dürli usullary bar. Mysal üçin, AR önümdäki bellikler ýa-da ugurlar ýaly hakyky dünýädäki zatlar hakda maglumat bermek üçin ulanylyp bilner. AR, adaty oýunlara we simulýasiýalara garanyňda has täsirli we özüne çekiji oýunlary we simulýasiýalary döretmek üçin hem ulanylyp bilner.
 AR henizem ösüşiň başlangyç döwründe, ýöne esasy bozujy tehnologiýa bolmak mümkinçiligine eýe. AR-nyň işleýşimizi, öwrenmegimizi we oýnamagymyzy üýtgetmek mümkinçiligi bar. Durmuşymyzy has öndürijilikli, has täsirli we gyzykly etmek üçin mümkinçilikleri bar.
 
-## AR-nyň potensial peýdalary:
+### AR-nyň potensial peýdalary:
 * **Önümçiligiň ýokarlanmagy:** AR bize hakyky wagtda maglumat we görkezmeler bermek arkaly has öndürijilikli bolup biler. Mysal üçin, AR hirurglara operasiýa etmekde ýa-da zawod işgärlerine önüm ýygnamaga kömek etmek üçin ulanylyp bilner.
 
 * **Kämilleşdirilen okuw:** AR öwrenmegi has täsirli we özüne çekiji edip täze zatlary öwrenmäge kömek edip biler. Mysal üçin, AR okuwçylara anatomiýa öwretmek ýa-da saz guralyny çalmagy öwretmek üçin ulanylyp bilner.
 
 * **Köpçüligiň köpelmegi:** AR täze we tolgundyryjy tejribe döredip has gyzykly bolmaga kömek edip biler. Mysal üçin, AR oýun oýnamak, film görmek ýa-da täze ýerleri öwrenmek üçin ulanylyp bilner.
 
-## AR-nyň käbir kynçylyklary:
+### AR-nyň käbir kynçylyklary:
 
 * **Bahasy:** AR tehnologiýasy henizem gaty gymmat. Bu köp kärhanalar we sarp edijiler üçin kabul edilmek üçin päsgelçilikdir.
 * **Çylşyrymlylyk:** AR tehnologiýasy ösmek we ulanmak üçin çylşyrymly bolup biler. Bu ogullyga almak üçin başga bir päsgelçilikdir.
@@ -20,7 +19,7 @@ AR henizem ösüşiň başlangyç döwründe, ýöne esasy bozujy tehnologiýa b
 
 Kynçylyklara garamazdan, AR kompýuterler we daş-töweregimizdäki dünýä bilen gatnaşygymyzy üýtgetmek üçin geljegi uly tehnologiýa. AR tehnologiýasy ösmegi bilen, gündelik durmuşymyzda AR-yň ulanylyşyny has köp göreris.
 
-## **AR-nyň iň geljegi uly goşundylary:**
+### **AR-nyň iň geljegi uly goşundylary:**
 
 * **Bölek satuw:** AR müşderilere öýlerindäki önümleri göz öňüne getirmäge ýa-da önümleri satyn almazdan ozal has köp öwrenmäge kömek edip biler.
 Önümçilik: AR işçilere önümleri has netijeli ýygnamak we ýalňyşlyklaryň öňüni almak üçin ulanylyp bilner.
