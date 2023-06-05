@@ -21,7 +21,7 @@ AR henizem ösüşiň başlangyç döwründe, ýöne esasy bozujy tehnologiýa b
 
 Kynçylyklara garamazdan, AR kompýuterler we daş-töweregimizdäki dünýä bilen gatnaşygymyzy üýtgetmek üçin geljegi uly tehnologiýa. AR tehnologiýasy ösmegi bilen, gündelik durmuşymyzda AR-yň ulanylyşyny has köp göreris.
 
-**## AR-nyň iň geljegi uly goşundylary:**
+## **AR-nyň iň geljegi uly goşundylary:**
 
 * **Bölek satuw:** AR müşderilere öýlerindäki önümleri göz öňüne getirmäge ýa-da önümleri satyn almazdan ozal has köp öwrenmäge kömek edip biler.
 Önümçilik: AR işçilere önümleri has netijeli ýygnamak we ýalňyşlyklaryň öňüni almak üçin ulanylyp bilner.
