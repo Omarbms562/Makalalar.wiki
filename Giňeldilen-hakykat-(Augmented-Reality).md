@@ -37,4 +37,4 @@ AR, ýaşaýyş, işlemek we oýnamak usulymyzy üýtgetmek mümkinçiligi bolan
 ***
 Türkmenistanyň Oguz han adyndaky Inžener-tehnologiýalar uniwersitetiniň talyby
 
-**## Howmaýew Gurbannazar**
+## **Howmaýew Gurbannazar**
