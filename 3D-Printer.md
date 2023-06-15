@@ -44,7 +44,4 @@ Käbir bilermenler 3D çap etmegiň önümçilige öwrülişik edip biljekdigine
 3D çap etmegiň doly täsiriniň nähili boljakdygyny diňe wagt görkezer. Şeýle-de bolsa, bu tehnologiýanyň ýaşaýyş we işleýşimizi üýtgetmek mümkinçiliginiň bardygy aýdyňdyr.
 
 ***
-                                                                    Türkmenistanyň Oguzhan adyndaky Inžener tehnologiýalar uniwersitetiniň talyby 
-_                                                                                                      
-[3d printer.docx](https://github.com/Omarbms562/Makalalar/files/11761760/3d.printer.docx)
- Orunow Babageldi & Muhammetberdiýew Kuwat_
+                                                                 ** Türkmenistanyň Oguzhan adyndaky Inžener tehnologiýalar uniwersitetiniň talyby **
