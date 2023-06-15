@@ -1,11 +1,18 @@
-3D printerler: Önümçiligiň geljegi
+**3D printerler: Önümçiligiň geljegi**
+
 Goşmaça önümçilik diýlip hem atlandyrylýan 3D çap etmek, sanly faýldan üç ölçegli obýektleri döretmek prosesi. Bu proses, kompýuteriň kömegi bilen obýektiň modeli (CAD) modeli bilen başlaýar, soňra inçe gatlaklara bölünýär. Soňra 3D printer, obýekt gutarýança plastmassa ýa-da metal ýaly materiallary goýup, her gatlagy döredýär.
 3D çap etmek, köp sanly amaly goşundy bilen çalt ösýän tehnologiýa. Ol eýýäm dürli pudaklarda prototipleri, bölekleri we taýýar önümleri döretmek üçin ulanylýar:
+
 •	Awtoulag: Awtoulaglar, ýük awtoulaglary we beýleki ulaglar üçin prototipleri we bölekleri döretmek üçin 3D printerler ulanylýar.
+
 •	Aerokosmos: Uçarlar, dikuçarlar we beýleki uçarlar üçin bölekler döretmek üçin 3D printerler ulanylýar.
+
 •	Lukmançylyk: 3D printerler protez, implant we beýleki lukmançylyk enjamlaryny döretmek üçin ulanylýar.
+
 •	Gurluşyk: Jaýlary, mekdepleri we beýleki gurluşlary döretmek üçin 3D printerler ulanylýar.
+
 •	Bölek satuw: 3D printerler aýakgap, şaý-sepler we oýunjaklar ýaly ýöriteleşdirilen önümleri döretmek üçin ulanylýar.
+
 3D çap etmegiň mümkin bolan amaly giň we tehnologiýa henizem ösýär. 3D printerler has elýeterli we elýeterli bolansoň, olaryň dürli pudaklarda has giňden ulanylmagy ähtimal.
 3D çap etmegiň artykmaçlyklary
 3D printerleri ulanmagyň köp peýdasy bar, şol sanda:
