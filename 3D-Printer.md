@@ -15,8 +15,6 @@ Goşmaça önümçilik diýlip hem atlandyrylýan 3D çap etmek, sanly faýldan 
 
 3D çap etmegiň mümkin bolan amaly giň we tehnologiýa henizem ösýär. 3D printerler has elýeterli we elýeterli bolansoň, olaryň dürli pudaklarda has giňden ulanylmagy ähtimal.
 
-**3D çap etmegiň artykmaçlyklary**
-
 3D printerleri ulanmagyň köp peýdasy bar, şol sanda:
 
 •	Özbaşdaklaşdyrma: 3D printerler ulanyjynyň aýratyn zerurlyklaryna laýyklaşdyrylan obýektleri döredip biler. Bu köplenç özleşdirilmedik köpçülikleýin öndürilýän zatlary öndürýän adaty önümçilik usullaryndan tapawutlanýar.
@@ -41,7 +39,6 @@ Goşmaça önümçilik diýlip hem atlandyrylýan 3D çap etmek, sanly faýldan 
 
 3D çap etmek, ajaýyp geljegi bolan çalt ösýän tehnologiýa. Tehnologiýa ösmegi bilen 3D printerleriň has elýeterli, elýeterli we takyk bolmagy ähtimal. Bu, dürli pudaklarda 3D printerleriň has giňden kabul edilmegine getirer.
 Käbir bilermenler 3D çap etmegiň önümçilige öwrülişik edip biljekdigine ynanýarlar. 3D printerleriň galyndylary azaldyp we netijeliligini ýokarlandyrjak isleg boýunça önüm öndürip biljekdigini öňe sürýärler. Beýlekiler, 3D çap etmegiň bölek satuw pudagyna uly täsir edip biljekdigine ynanýarlar. 3D printerleriň sarp edijilere önümleriň aýratyn zerurlyklaryna laýyklaşdyrylyp, satuwyň köpelmegine sebäp bolup biljekdigini öňe sürýärler.
-3D çap etmegiň doly täsiriniň nähili boljakdygyny diňe wagt görkezer. Şeýle-de bolsa, bu tehnologiýanyň ýaşaýyş we işleýşimizi üýtgetmek mümkinçiliginiň bardygy aýdyňdyr.
 
 ***
 Türkmenistanyň Oguzhan adyndaky Inžener tehnologiýalar uniwersitetiniň talyby 
