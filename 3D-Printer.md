@@ -14,18 +14,31 @@ Goşmaça önümçilik diýlip hem atlandyrylýan 3D çap etmek, sanly faýldan 
 •	Bölek satuw: 3D printerler aýakgap, şaý-sepler we oýunjaklar ýaly ýöriteleşdirilen önümleri döretmek üçin ulanylýar.
 
 3D çap etmegiň mümkin bolan amaly giň we tehnologiýa henizem ösýär. 3D printerler has elýeterli we elýeterli bolansoň, olaryň dürli pudaklarda has giňden ulanylmagy ähtimal.
-3D çap etmegiň artykmaçlyklary
+
+**3D çap etmegiň artykmaçlyklary**
+
 3D printerleri ulanmagyň köp peýdasy bar, şol sanda:
+
 •	Özbaşdaklaşdyrma: 3D printerler ulanyjynyň aýratyn zerurlyklaryna laýyklaşdyrylan obýektleri döredip biler. Bu köplenç özleşdirilmedik köpçülikleýin öndürilýän zatlary öndürýän adaty önümçilik usullaryndan tapawutlanýar.
+
 •	Azaldylýan galyndylar: 3D printerler diňe galyndylary azaldýan obýekti döretmek üçin zerur materiallary ulanýarlar. Bu köplenç köp galyndy material öndürýän adaty önümçilik usullaryndan tapawutlanýar.
+
 •	Tizlik: 3D printerler adaty önümçilik usullaryndan has çalt zatlar döredip biler. Sebäbi 3D printerleriň galyplary döretmek ýa-da ölmek zerurlygy ýok, bu ýasamak üçin köp wagt alyp biler.
+
 •	Çykdajylaryň netijeliligi: 3D printerler has elýeterli bolýar, bu bolsa kärhanalar we şahsyýetler üçin has tygşytly bolýar.
-3D çap etmegiň kemçilikleri
+
+**3D çap etmegiň kemçilikleri**
+
 3D printerleri ulanmagyň käbir kemçilikleri hem bar, şol sanda:
+
 •	Takyklyk: 3D printerler soňky önümde ýalňyşlyklara sebäp bolup biljek adaty önümçilik usullary ýaly takyk däl.
+
 •	Material çäklendirmeler: 3D printerler diňe döredilip bilinjek obýektleriň görnüşlerini çäklendirýän käbir materiallary ulanyp biler.
+
 •	Howpsuzlyk: 3D printerler dogry ulanylmasa howply bolup biler. Sebäbi printerler ýanmaga sebäp bolup biljek gyzgyn materiallary ulanýarlar.
-3D çap etmegiň geljegi
+
+**3D çap etmegiň geljegi**
+
 3D çap etmek, ajaýyp geljegi bolan çalt ösýän tehnologiýa. Tehnologiýa ösmegi bilen 3D printerleriň has elýeterli, elýeterli we takyk bolmagy ähtimal. Bu, dürli pudaklarda 3D printerleriň has giňden kabul edilmegine getirer.
 Käbir bilermenler 3D çap etmegiň önümçilige öwrülişik edip biljekdigine ynanýarlar. 3D printerleriň galyndylary azaldyp we netijeliligini ýokarlandyrjak isleg boýunça önüm öndürip biljekdigini öňe sürýärler. Beýlekiler, 3D çap etmegiň bölek satuw pudagyna uly täsir edip biljekdigine ynanýarlar. 3D printerleriň sarp edijilere önümleriň aýratyn zerurlyklaryna laýyklaşdyrylyp, satuwyň köpelmegine sebäp bolup biljekdigini öňe sürýärler.
 3D çap etmegiň doly täsiriniň nähili boljakdygyny diňe wagt görkezer. Şeýle-de bolsa, bu tehnologiýanyň ýaşaýyş we işleýşimizi üýtgetmek mümkinçiliginiň bardygy aýdyňdyr.
