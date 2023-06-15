@@ -46,6 +46,6 @@ Käbir bilermenler 3D çap etmegiň önümçilige öwrülişik edip biljekdigine
 ***
 Türkmenistanyň Oguzhan adyndaky Inžener tehnologiýalar uniwersitetiniň talyby 
 
-_Orunow Babageldi & Muhammetberdiýew Kuwat_
+**_Orunow Babageldi & Muhammetberdiýew Kuwat_**
 
 [Uploading 3d printer.docx…]()
