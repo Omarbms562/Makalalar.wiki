@@ -45,4 +45,5 @@ Türkmenistanyň Oguzhan adyndaky Inžener tehnologiýalar uniwersitetiniň taly
 
 **_Orunow Babageldi & Muhammetberdiýew Kuwat_**
 
-[Uploading 3d printer.docx…]()
+[3d printer.docx](https://github.com/Omarbms562/Makalalar/files/11761943/3d.printer.docx)
+
