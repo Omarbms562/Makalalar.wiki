@@ -27,4 +27,5 @@ Technology is a powerful tool that can be used to improve our lives in many ways
 **Türkmenistanyň Oguzhan adyndaky Inžener tehnologiýalar uniwersitetiniň talyby**
 
 _Ýusubowa Sewara & Balhanowa Gurbansoltan_
+
 [Technology is shaping our world.docx](https://github.com/Omarbms562/Makalalar/files/12908798/Technology.is.shaping.our.world.docx)
