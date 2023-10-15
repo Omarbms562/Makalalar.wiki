@@ -18,8 +18,6 @@ Here are some specific examples of how technology is being used to improve our l
 
 •	Education: Technology is being used to make education more accessible and engaging for students of all ages. For example, online learning platforms allow students to learn from anywhere in the world at any time. And educational games and simulations can help students to learn new concepts in a fun and interactive way.
 
-•	Environment: Technology is being used to develop new solutions to environmental problems such as climate change and pollution. For example, renewable energy technologies such as solar and wind power can help to reduce our reliance on fossil fuels. And electric vehicles can help to reduce air pollution.
-
 •	Communication: Technology has made it easier than ever to stay connected with friends and family members all over the world. Social media platforms such as Facebook and Twitter allow us to share our lives with others and to keep in touch with old friends. Video chat platforms such as Skype and Zoom allow us to see and talk to people in real time, even if they are far away.
 
 Technology is a powerful tool that can be used to improve our lives in many ways. It is important to use technology responsibly and to be aware of the potential risks. But we should also be excited about the possibilities that technology presents for the future.
